@@ -9,7 +9,7 @@ list is how they stay out of each other's way. Rules, agreed with Randy on Nov 1
 - **Every change goes on a preview first and goes live only on Randy's "Go".** One agent at a time on this site.
 
 In flight now:
-- **Star Atlas in the Desks row:** branch `star-atlas-desk`, preview, Claude app, Dec 2, 2026 ~8:45 pm CT. Waiting for Randy's "Go".
+- Nothing in flight.
 
 ---
 
@@ -121,7 +121,7 @@ Randy, Nov 27, 2026 ~4:07 pm CT: "Let's do the same with the vaccine desk as we 
 
 
 
-## Dec 2, 2026: Star Atlas added to the Desks row (preview, waiting for "Go")
+## Dec 2, 2026: Star Atlas added to the Desks row (LIVE ~8:43 pm CT; Randy: "Go")
 Randy launched a new desk, Star Atlas (https://star-atlas-three.vercel.app, repo fv6ntdqpg5-pixel/star-atlas), and added it to
 The Wire & Ledger's Desks row the same evening; then: "As always - work down the list" (next on the list: link it from the
 other desks). Here: "Star Atlas" (dot #3A9BDC) added at the end of the Desks row; `star-atlas-three` added to the look-carrying
